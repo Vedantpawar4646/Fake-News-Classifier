@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# Large Data (Optional: If files are >100MB, git rejects them. If small, you can keep them.)
+# data/
+
+# OS specific
+.DS_Store
+Thumbs.db
